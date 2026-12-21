@@ -1,48 +1,22 @@
-# MiniAiLive All-in-One Face SDK for Android
+# MiniAiLive Face Attributes SDK for Android
 
 **Fully on-premise facial biometric SDK for Android.** The SDK brings together face recognition, face liveness detection, and face attribute analysis in one Android integration.
 
 ## Quick start
 
-- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=drive_link).
-- [ ] Download the [Latest APK demo](https://drive.google.com/file/d/1HJw45X0aVMrEmvuD83EXqevyD3yM1UkU/view?usp=sharing).
+- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1YFDQ2awXqr6PMlyrUNICfZdNp7cywJta/view?usp=drive_link).
+- [ ] Download the [Latest APK demo](https://drive.google.com/file/d/1HVsxFnEBZC6LlbqwNm6iGCdeizryDaCl/view?usp=drive_link).
 - [ ] Open the project in Android Studio.
 - [ ] Connect a **physical Android device**, then build and run the `:app` configuration.
 - [ ] The demo includes a license key for the `com.miniai.recognition.test` application ID. Contact us to request a license for your own `applicationId`.
 
 ## Introduction
 
-MiniAiLive All-in-One Face SDK is an AI-powered facial biometric solution that combines three core capabilities in a unified Android SDK:
-
-1. **Face Recognition** — facial detection, verification, identification, matching, and embedding extraction.
-2. **Face Liveness Detection** — analysis intended to help distinguish a live person from common presentation attacks.
-3. **Face Attribute Analysis** — facial attribute and image-quality analysis.
-
-The SDK is designed for developers building identity verification, authentication, access-control, digital-onboarding, and other facial biometric applications.
+MiniAiLive Face Attributes SDK is facial attribute and image-quality analysis.
 
 ## Core capabilities
 
-### 1. Face Recognition
-
-Facial recognition capabilities for identifying and verifying individuals using facial biometric information.
-
-- **Face Detection:** Detects and locates faces in images or video frames.
-- **1:1 Face Verification:** Compares two facial images to assess whether they belong to the same person.
-- **1:N Face Identification:** Searches a facial database for potential matches.
-- **Face Matching:** Calculates a facial similarity score between facial images.
-- **Face Embedding Extraction:** Generates numerical facial representations for biometric comparison and matching.
-
-### 2. Face Liveness Detection
-
-Face liveness analysis designed to help distinguish genuine users from presentation attacks.
-
-- **Live Face Detection:** Analyzes whether a face appears to come from a live person.
-- **Photo Attack Detection:** Helps detect presentation attempts using printed photographs.
-- **Screen Replay Detection:** Helps identify presentation attempts using images or video displayed on a screen.
-- **Spoofing Detection:** Adds a security layer against supported facial presentation attacks.
-- **Liveness Score:** Provides a score that can be used with an application-defined decision threshold.
-
-### 3. Face Attribute Analysis
+### 1. Face Attribute Analysis
 
 Facial attribute and image analysis for supported downstream application use cases.
 
@@ -51,12 +25,6 @@ Facial attribute and image analysis for supported downstream application use cas
 - **Emotion Recognition:** Analyzes facial expressions and estimates emotional states.
 - **Face Quality Assessment:** Evaluates facial image quality for biometric processing.
 - **Facial Feature Analysis:** Extracts supported facial characteristics for downstream applications.
-
-> **Note:** The availability and performance of individual capabilities depend on the SDK version, model, input quality, and configuration. Validate each capability in your target environment before relying on it in production.
-
-## One SDK. Three Powerful Technologies.
-
-Bring Face Recognition, Face Liveness Detection, and Face Attribute Analysis together with MiniAiLive All-in-One Face SDK — a unified facial biometric toolkit for Android applications.
 
 ## System requirements
 
@@ -75,12 +43,12 @@ Bring Face Recognition, Face Liveness Detection, and Face Attribute Analysis tog
 
 The `libs/facerecognitionsdk.aar` file is not included in this GitHub repository because the binary is too large. Download the full SDK package and place the AAR in the project's `libs` directory.
 
-**[Download the Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1wva-O3OfdKVeNQThxDCZjwJ_BoLFyqPg/view?usp=drive_link)**
+**[Download the Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1YFDQ2awXqr6PMlyrUNICfZdNp7cywJta/view?usp=drive_link)**
 
 The expected project structure is:
 
 ```text
-Android-FaceRecognition/
+FaceAttributes-Android/
 └── libs/
     └── facerecognitionsdk.aar
 ```
